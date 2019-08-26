@@ -15,4 +15,6 @@ There are some other cool properties I'd like to follow up on:
 
 **To compare sampled vectors to the feasible set or METE, I think we can use the distribution of distances to the centroid of the "null" distribution as the comparison metric.**
 
-- I tried several ways of comparing the coefficients of a focal sample to the coefficients of many samples drawn from established "null" distributions. The distance to the centroid is consistent with what's visually evident on plots of focal vs. sampled coefficients. This is a way to reduce the dimensionality (nb of coefficients) to a single metric (distance to centroid, or quantile of distance to centroid). 
+I tried several ways of comparing the coefficients of a focal sample to the coefficients of many samples drawn from established "null" distributions. The distance to the centroid is consistent with what's visually evident on plots of focal vs. sampled coefficients. This is a way to reduce the dimensionality (nb of coefficients) to a single metric (distance to centroid, or quantile of distance to centroid). 
+
+**I am curious how our ability to detect deviations changes across scales of S and N.**
