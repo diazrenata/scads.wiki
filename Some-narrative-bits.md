@@ -1,0 +1,18 @@
+Locey and White demonstrated that the majority of elements in the feasible set have a hollow-curve shape. The hollow-curve therefore is a relatively slippery source of information about idiosyncracies or non-random signatures in a particular SAD. However, looking in more detail at the form of the distribution, beyond the general hollow curve shape, may offer insight. Locey and White noted that most empirical SADs were less even than the majority of the feasible set.
+
+Quantifying the *degree* and *nature* of any difference between an empirical vector and the general central tendency of the feasible set is nontrivial. These vectors do not conform to traditional, tractable distributions; by approximating an SAD using any of the numerous candidate distributions-of-approximate-fit, we elide potentially important details about the observed data. Indeed, the very idiosyncracies that decrease the fit of an idealized probability distribution to an empirical vector seem likely to contain the most information about possible biological processes driving a system away from a neutral or chaotic state. Various metrics of distance between candidate vectors, or distances to a centroid or "most-common" vector, are both computationally intensive and sensitive to important assumptions, implicit or explicit, about the importance of different kinds of deviation. Do we log transform? Is it more important to accurately fit the number of singletons, or the absolute ratios of the two or three most abundant species? Etc.
+
+Approximation using Legendre polynomials allows us to compress almost all of the information contained in an arbitrary vector into a sequence of coefficients used to fit Legendre polynomials to the vector of interest. Legendre approximation is entirely reproducible and, if sufficient polynomials are used, results in almost no information loss. The coefficients of best fit relating the Legendre polynomials to a vector of interest become variables of interest themselves. The vectors of coefficients uniquely describe their corresponding distributions, and are on a comparable scale to each other. Perhaps we can quantify the distance between a distributions using the distance between their Legendre coefficients, and characterize both the degree and quality of these differences using the amount of difference and the locations of the differences *in coefficient space*. 
+
+This approach, while enticing, requires proof of concept. We would like our measurements to reasonably capture our intuition, whatever it is we mean by "deviation" or "difference". 
+
+We want our measurements to be as accurate as possible wrt capturing what is going on with the thing they are measuring. 
+We want our measurements to be sensitive to variation at the level of detail that our intuition is focused on. 
+We want things that our measurements think are similar to look similar.
+We want things that our measurements think are different to look different.
+We would *really like* it if we can relate changes in one aspect of our measurements to some isolated change in the thing it is measuring. (PCA?)
+
+- Does the Legendre approximation faithfully capture the observed/simulated vectors?
+- Is there variation in the Legendre coefficients? (Is that variation meaningful?)
+- Do outliers in the Legendre coefficient cloud correspond to outliers in the vectors cloud?
+- How do the Legendre coefficients relate to other ways we have used of summarizing SAD shape? (I chased down skewness and to a lesser extent evar here.)
