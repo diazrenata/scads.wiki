@@ -16,3 +16,4 @@ We would *really like* it if we can relate changes in one aspect of our measurem
 - Is there variation in the Legendre coefficients? (Is that variation meaningful?)
 - Do outliers in the Legendre coefficient cloud correspond to outliers in the vectors cloud?
 - How do the Legendre coefficients relate to other ways we have used of summarizing SAD shape? (I chased down skewness and to a lesser extent evar here.)
+- How do particular values of particular coefficients manifest in the predicted distributions?
